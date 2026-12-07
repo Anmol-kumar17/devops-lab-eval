@@ -1,0 +1,8 @@
+services:
+  web:
+    build: .
+    image: anmolkumar17/devops-lab-app:latest
+    container_name: lab-compose-app
+    ports:
+      - "5000:5000"
+    restart: unless-stopped
